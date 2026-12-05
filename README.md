@@ -204,8 +204,10 @@ Compatibility Prediction
 ## 👨‍💻 Author
 
 **Tumesh Saini**
+**Ayush Yadav**
+**Naitik Upadhyay**
 
-GitHub: [@LuciferBot05](https://github.com/LuciferBot05)
+
 
 ## 📄 License
 
