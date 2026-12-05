@@ -1,7 +1,0 @@
-
-cpu_socket,mb_socket,ram_type,mb_ram_type,power_deficit,gpu_fits,cooler_fits,label
-AM5,AM5,DDR5,DDR5,0,1,1,1
-AM5,LGA1700,DDR5,DDR5,0,1,1,0
-AM4,AM4,DDR4,DDR4,0,1,1,1
-AM4,AM5,DDR4,DDR5,0,1,1,0
-LGA1700,LGA1700,DDR5,DDR5,1,1,1,0
